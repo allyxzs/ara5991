@@ -1,0 +1,33 @@
+{
+ "n": 5991,
+ "name": "Rural Energy & Autonomy Organizer",
+ "function": "Countryside energy consumption calculator",
+ "palette": "#ff70a6",
+ "layout": "rows",
+ "port": 59910,
+ "defaults": [
+  52.0,
+  13.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  39.0,
+  4.33,
+  31.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (energy tasks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M66 14 L34 66 h22 L48 106 L88 50 H64 Z\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
