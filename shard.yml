@@ -1,0 +1,10 @@
+name: ara5991
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Energy & Autonomy Organizer — Countryside energy consumption calculator (ARA 5991, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5991:
+    main: src/main.cr
